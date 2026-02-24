@@ -1,0 +1,502 @@
+[
+  {
+    "id": "e001",
+    "name": "MacBook Air M2",
+    "category": "electronics",
+    "brand": "Apple",
+    "price": 1099,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=400&q=80",
+    "description": "Ultra-thin laptop with Apple M2 chip"
+  },
+  {
+    "id": "e002",
+    "name": "Sony WH-1000XM5 Headphones",
+    "category": "electronics",
+    "brand": "Sony",
+    "price": 349,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=400&q=80",
+    "description": "Industry-leading noise cancelling headphones"
+  },
+  {
+    "id": "e003",
+    "name": "Apple Watch Series 9",
+    "category": "electronics",
+    "brand": "Apple",
+    "price": 399,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=400&q=80",
+    "description": "Advanced smartwatch with health tracking"
+  },
+  {
+    "id": "e004",
+    "name": "Canon EOS R50 Camera",
+    "category": "electronics",
+    "brand": "Canon",
+    "price": 679,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=400&q=80",
+    "description": "Mirrorless camera perfect for content creators"
+  },
+  {
+    "id": "e005",
+    "name": "iPhone 15 Pro",
+    "category": "electronics",
+    "brand": "Apple",
+    "price": 999,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?auto=format&fit=crop&w=400&q=80",
+    "description": "Pro-grade smartphone with titanium design"
+  },
+  {
+    "id": "e006",
+    "name": "iPad Pro 12.9\"",
+    "category": "electronics",
+    "brand": "Apple",
+    "price": 1099,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=400&q=80",
+    "description": "Professional tablet with Liquid Retina display"
+  },
+  {
+    "id": "e007",
+    "name": "Bose SoundLink Revolve+",
+    "category": "electronics",
+    "brand": "Bose",
+    "price": 299,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=400&q=80",
+    "description": "360° Bluetooth speaker with deep bass"
+  },
+  {
+    "id": "e008",
+    "name": "Sony WF-1000XM5 Earbuds",
+    "category": "electronics",
+    "brand": "Sony",
+    "price": 279,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=400&q=80",
+    "description": "True wireless earbuds with best-in-class ANC"
+  },
+  {
+    "id": "e009",
+    "name": "Keychron K2 Mechanical Keyboard",
+    "category": "electronics",
+    "brand": "Keychron",
+    "price": 89,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=400&q=80",
+    "description": "Compact wireless mechanical keyboard"
+  },
+  {
+    "id": "e010",
+    "name": "Logitech MX Master 3S Mouse",
+    "category": "electronics",
+    "brand": "Logitech",
+    "price": 99,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=400&q=80",
+    "description": "Advanced wireless mouse for productivity"
+  },
+  {
+    "id": "c001",
+    "name": "Classic White T-Shirt",
+    "category": "clothing",
+    "brand": "Uniqlo",
+    "price": 19,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80",
+    "description": "Premium cotton everyday essential"
+  },
+  {
+    "id": "c002",
+    "name": "Slim Fit Denim Jeans",
+    "category": "clothing",
+    "brand": "Levi's",
+    "price": 79,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=400&q=80",
+    "description": "Classic 511 slim fit jeans in medium wash"
+  },
+  {
+    "id": "c003",
+    "name": "Floral Midi Dress",
+    "category": "clothing",
+    "brand": "Zara",
+    "price": 59,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=400&q=80",
+    "description": "Flowy floral print midi dress for summer"
+  },
+  {
+    "id": "c004",
+    "name": "Biker Leather Jacket",
+    "category": "clothing",
+    "brand": "AllSaints",
+    "price": 299,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=400&q=80",
+    "description": "Genuine leather jacket with moto details"
+  },
+  {
+    "id": "c005",
+    "name": "Chunky Knit Sweater",
+    "category": "clothing",
+    "brand": "H&M",
+    "price": 49,
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=400&q=80",
+    "description": "Cozy oversized knit pullover in cream"
+  },
+  {
+    "id": "c006",
+    "name": "Oxford Button-Down Shirt",
+    "category": "clothing",
+    "brand": "Brooks Brothers",
+    "price": 89,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=400&q=80",
+    "description": "Classic oxford cloth button-down shirt"
+  },
+  {
+    "id": "c007",
+    "name": "Essential Zip Hoodie",
+    "category": "clothing",
+    "brand": "Champion",
+    "price": 55,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f15732ce?auto=format&fit=crop&w=400&q=80",
+    "description": "Heavyweight fleece zip-up hoodie"
+  },
+  {
+    "id": "c008",
+    "name": "Pleated Midi Skirt",
+    "category": "clothing",
+    "brand": "& Other Stories",
+    "price": 69,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1561932336-6e5fcb84e6d3?auto=format&fit=crop&w=400&q=80",
+    "description": "Satin pleated midi skirt in dusty rose"
+  },
+  {
+    "id": "c009",
+    "name": "Linen Wide Leg Trousers",
+    "category": "clothing",
+    "brand": "Mango",
+    "price": 65,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=400&q=80",
+    "description": "Breathable linen trousers for warm weather"
+  },
+  {
+    "id": "c010",
+    "name": "Camel Wool Overcoat",
+    "category": "clothing",
+    "brand": "COS",
+    "price": 295,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1548624149-f9c7c09b2c6e?auto=format&fit=crop&w=400&q=80",
+    "description": "Tailored wool overcoat in camel tone"
+  },
+  {
+    "id": "s001",
+    "name": "Nike Air Max 270",
+    "category": "shoes",
+    "brand": "Nike",
+    "price": 150,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80",
+    "description": "Lifestyle sneaker with large Air unit heel"
+  },
+  {
+    "id": "s002",
+    "name": "Adidas Ultraboost 23",
+    "category": "shoes",
+    "brand": "Adidas",
+    "price": 190,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=400&q=80",
+    "description": "Premium running shoe with responsive Boost"
+  },
+  {
+    "id": "s003",
+    "name": "Chelsea Ankle Boots",
+    "category": "shoes",
+    "brand": "Dr. Martens",
+    "price": 170,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=400&q=80",
+    "description": "Iconic leather Chelsea boots"
+  },
+  {
+    "id": "s004",
+    "name": "Classic Block Heel Pumps",
+    "category": "shoes",
+    "brand": "Sam Edelman",
+    "price": 100,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1515347619252-60a4bf4fff4f?auto=format&fit=crop&w=400&q=80",
+    "description": "Versatile block heel pumps in nude leather"
+  },
+  {
+    "id": "s005",
+    "name": "Common Projects Achilles Low",
+    "category": "shoes",
+    "brand": "Common Projects",
+    "price": 445,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=400&q=80",
+    "description": "Minimalist white leather sneakers"
+  },
+  {
+    "id": "s006",
+    "name": "Birkenstock Arizona Sandals",
+    "category": "shoes",
+    "brand": "Birkenstock",
+    "price": 110,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1512273222628-4f57f7fc26b3?auto=format&fit=crop&w=400&q=80",
+    "description": "Classic two-strap comfort sandals"
+  },
+  {
+    "id": "s007",
+    "name": "Converse Chuck Taylor All Star",
+    "category": "shoes",
+    "brand": "Converse",
+    "price": 65,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=400&q=80",
+    "description": "Iconic canvas high-top sneaker"
+  },
+  {
+    "id": "s008",
+    "name": "Timberland 6\" Premium Boots",
+    "category": "shoes",
+    "brand": "Timberland",
+    "price": 198,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1600185652960-4ba5f8e3d79c?auto=format&fit=crop&w=400&q=80",
+    "description": "Waterproof nubuck leather work boots"
+  },
+  {
+    "id": "s009",
+    "name": "Vans Slip-On Pro",
+    "category": "shoes",
+    "brand": "Vans",
+    "price": 70,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1534361960057-19f4434a337d?auto=format&fit=crop&w=400&q=80",
+    "description": "Skate-ready canvas slip-on sneaker"
+  },
+  {
+    "id": "s010",
+    "name": "New Balance 574 Classic",
+    "category": "shoes",
+    "brand": "New Balance",
+    "price": 100,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=400&q=80",
+    "description": "Heritage running-inspired sneaker"
+  },
+  {
+    "id": "b001",
+    "name": "Herschel Little America Backpack",
+    "category": "bags",
+    "brand": "Herschel",
+    "price": 110,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=400&q=80",
+    "description": "Classic 25L daypack with laptop sleeve"
+  },
+  {
+    "id": "b002",
+    "name": "Gucci GG Marmont Handbag",
+    "category": "bags",
+    "brand": "Gucci",
+    "price": 1290,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=400&q=80",
+    "description": "Matelassé leather shoulder bag"
+  },
+  {
+    "id": "b003",
+    "name": "Canvas Market Tote",
+    "category": "bags",
+    "brand": "L.L.Bean",
+    "price": 39,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1588099768531-a72d4a198538?auto=format&fit=crop&w=400&q=80",
+    "description": "Durable canvas tote for everyday use"
+  },
+  {
+    "id": "b004",
+    "name": "Slim Bifold Leather Wallet",
+    "category": "bags",
+    "brand": "Bellroy",
+    "price": 79,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=400&q=80",
+    "description": "Ultra-slim genuine leather card wallet"
+  },
+  {
+    "id": "b005",
+    "name": "Patagonia Black Hole Duffel 55L",
+    "category": "bags",
+    "brand": "Patagonia",
+    "price": 179,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1435575653489-b0873ec954e2?auto=format&fit=crop&w=400&q=80",
+    "description": "Recycled ripstop duffel for adventures"
+  },
+  {
+    "id": "b006",
+    "name": "Nomatic Travel Pack 20L",
+    "category": "bags",
+    "brand": "Nomatic",
+    "price": 279,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=400&q=80",
+    "description": "Waterproof carry-on travel backpack"
+  },
+  {
+    "id": "b007",
+    "name": "Loewe Puzzle Crossbody Bag",
+    "category": "bags",
+    "brand": "Loewe",
+    "price": 1650,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=400&q=80",
+    "description": "Geometric leather crossbody bag"
+  },
+  {
+    "id": "b008",
+    "name": "Satin Evening Clutch",
+    "category": "bags",
+    "brand": "Kate Spade",
+    "price": 148,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=400&q=80",
+    "description": "Elegant satin clutch for formal occasions"
+  },
+  {
+    "id": "b009",
+    "name": "Nike Brasilia Gym Bag",
+    "category": "bags",
+    "brand": "Nike",
+    "price": 35,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?auto=format&fit=crop&w=400&q=80",
+    "description": "Durable duffel bag for training sessions"
+  },
+  {
+    "id": "b010",
+    "name": "Fjällräven Kånken Mini",
+    "category": "bags",
+    "brand": "Fjällräven",
+    "price": 80,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=400&q=80",
+    "description": "Iconic Swedish daypack in Vinylon F"
+  },
+  {
+    "id": "h001",
+    "name": "Eames Lounge Chair",
+    "category": "home",
+    "brand": "Herman Miller",
+    "price": 5795,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=400&q=80",
+    "description": "Iconic mid-century modern lounge chair"
+  },
+  {
+    "id": "h002",
+    "name": "Marble Coffee Table",
+    "category": "home",
+    "brand": "CB2",
+    "price": 799,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=400&q=80",
+    "description": "White marble top with brass base"
+  },
+  {
+    "id": "h003",
+    "name": "Arc Floor Lamp",
+    "category": "home",
+    "brand": "West Elm",
+    "price": 299,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1513506003901-1e6a35a2f9c7?auto=format&fit=crop&w=400&q=80",
+    "description": "Mid-century arc lamp with linen shade"
+  },
+  {
+    "id": "h004",
+    "name": "Velvet Throw Pillows Set",
+    "category": "home",
+    "brand": "Pottery Barn",
+    "price": 89,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd3?auto=format&fit=crop&w=400&q=80",
+    "description": "Set of 2 velvet cushion covers"
+  },
+  {
+    "id": "h005",
+    "name": "Monstera Deliciosa Plant",
+    "category": "home",
+    "brand": "The Sill",
+    "price": 65,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=400&q=80",
+    "description": "Large Swiss cheese plant in ceramic pot"
+  },
+  {
+    "id": "h006",
+    "name": "Handthrown Ceramic Mug",
+    "category": "home",
+    "brand": "East Fork",
+    "price": 48,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=400&q=80",
+    "description": "Hand-crafted stoneware coffee mug 12oz"
+  },
+  {
+    "id": "h007",
+    "name": "Soy Wax Candle Set",
+    "category": "home",
+    "brand": "Homesick",
+    "price": 34,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1608181831782-c84a17f95e92?auto=format&fit=crop&w=400&q=80",
+    "description": "Natural soy candle with woodwick"
+  },
+  {
+    "id": "h008",
+    "name": "Minimalist Vase Collection",
+    "category": "home",
+    "brand": "HAY",
+    "price": 75,
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1578500351865-d6c3706f46bc?auto=format&fit=crop&w=400&q=80",
+    "description": "Set of 3 terracotta bud vases"
+  },
+  {
+    "id": "h009",
+    "name": "Bamboo Wall Clock",
+    "category": "home",
+    "brand": "Umbra",
+    "price": 59,
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=400&q=80",
+    "description": "Silent sweep hand wall clock in bamboo"
+  },
+  {
+    "id": "h010",
+    "name": "Linen Duvet Cover Set",
+    "category": "home",
+    "brand": "Parachute",
+    "price": 199,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=400&q=80",
+    "description": "European flax linen duvet cover, king size"
+  }
+]
